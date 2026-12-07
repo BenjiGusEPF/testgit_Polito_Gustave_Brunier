@@ -14,6 +14,7 @@ public static void main(String[] args) {
 System.out.println("A : Gustave");
 System.out.println("B : Brunier");
 System.out.println("C : Polito");
+modif code 
 }
 }
    
